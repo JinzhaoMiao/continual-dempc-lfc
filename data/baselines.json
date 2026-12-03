@@ -1,0 +1,157 @@
+{
+  "liu": {
+    "control_steps": 1,
+    "q_diagonal": [
+      1000,
+      0.001,
+      0.001,
+      0.001,
+      10
+    ],
+    "r_diagonal": [
+      9000,
+      9000
+    ],
+    "load_bound": 0.148,
+    "support_terms": 500
+  },
+  "wang": {
+    "feedback_r": 1.0,
+    "feedback_radius": 0.99,
+    "tie_output_weight": 0.5,
+    "observer_rate": 0.15,
+    "observer_r": 3000.0,
+    "observer_radius": 0.99,
+    "harmonics": 1,
+    "wind_power_share": 0.2
+  },
+  "han": {
+    "source": "Han et al., TASE 2026, DOI 10.1109/TASE.2026.3652581",
+    "campaign_samples": 1200,
+    "campaigns": 3,
+    "sample_seconds": 0.5,
+    "history_states": 3,
+    "history_inputs": 2,
+    "training_seed": 2026101503,
+    "optimizer_seed": 2026101502,
+    "epochs": 128,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "ewc_lambda": 100.0,
+    "fisher_samples": 128,
+    "ae_widths": [
+      19,
+      64,
+      32,
+      24,
+      16
+    ],
+    "predictor_widths": [
+      16,
+      96,
+      64,
+      32,
+      16,
+      8,
+      5
+    ],
+    "normalization_state": [
+      0.2,
+      0.2,
+      0.2,
+      0.5,
+      0.2
+    ],
+    "normalization_input": [
+      0.2,
+      0.25
+    ],
+    "train_fraction": 0.8,
+    "prediction_steps": 10,
+    "control_steps": 2,
+    "tracking_q": [
+      500000.0,
+      200000.0,
+      0.1,
+      5000.0,
+      400000.0
+    ],
+    "increment_r": [
+      100000,
+      100000
+    ],
+    "increment_bounds": [
+      0.4,
+      0.5
+    ],
+    "constraint_penalty": 1000000.0,
+    "sta": {
+      "search_enforcement": 30,
+      "iterations": 5,
+      "alpha_max": 1.0,
+      "alpha_min": 0.0001,
+      "fc": 2.0,
+      "beta": 1.0,
+      "gamma": 1.0,
+      "delta": 1.0
+    },
+    "output_residual_margin_by_area": [
+      [
+        0.16642365455627442,
+        0.08873764157295227,
+        0.0,
+        0.10458746254444123,
+        0.0
+      ],
+      [
+        0.15712406992912295,
+        0.11780275940895082,
+        0.0,
+        0.12530882358551027,
+        0.0
+      ],
+      [
+        0.09500000119209291,
+        0.042767438888549815,
+        0.0,
+        0.13843279480934145,
+        0.0
+      ],
+      [
+        0.12983753681182864,
+        0.08745526015758516,
+        0.0,
+        0.19472650587558749,
+        0.0
+      ],
+      [
+        0.14400159358978273,
+        0.06699351727962495,
+        0.0,
+        0.09079779237508774,
+        0.0
+      ]
+    ],
+    "inference_layers": [
+      "Linear",
+      "LeakyReLU",
+      "Linear",
+      "LeakyReLU",
+      "Linear",
+      "LeakyReLU",
+      "Linear",
+      "LeakyReLU",
+      "Linear",
+      "Tanh",
+      "Linear",
+      "Tanh",
+      "Linear",
+      "Tanh",
+      "Linear",
+      "Tanh",
+      "Linear",
+      "Tanh",
+      "Linear"
+    ]
+  }
+}

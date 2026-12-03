@@ -1,0 +1,9 @@
+schedule,memory,full_rmse,magnitude_rmse,full_cost,magnitude_cost
+regular,only_B,0.0669,0.0676,5203.24,5281.73
+regular,both,0.0660,0.0667,4954.42,5047.39
+order_1,only_B,0.0671,0.0677,5235.09,5287.86
+order_1,both,0.0662,0.0667,4978.29,5052.53
+order_2,only_B,0.0671,0.0677,5231.80,5288.14
+order_2,both,0.0662,0.0667,4979.23,5052.83
+order_3,only_B,0.0671,0.0677,5236.55,5288.18
+order_3,both,0.0662,0.0667,4978.49,5052.90
